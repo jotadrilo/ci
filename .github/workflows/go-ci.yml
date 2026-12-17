@@ -64,12 +64,12 @@ on:
         description: golangci-lint version. Must understand the Go version in go.mod.
         type: string
         # renovate: datasource=github-releases depName=golangci/golangci-lint
-        default: v2.15.0
+        default: v2.16.0
       govulncheck-version:
         description: golang.org/x/vuln/cmd/govulncheck version.
         type: string
         # renovate: datasource=go depName=golang.org/x/vuln
-        default: v1.9.0
+        default: v1.11.0
       run-lint:
         description: Run golangci-lint.
         type: boolean
